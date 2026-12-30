@@ -68,3 +68,7 @@ The Laravel framework is open-sourced software licensed under the [MIT license](
 ## clone reposytory
 
 git clone https://github.com/RioSudrajat/GreenV.git
+
+## GreenV Repository Maintainer
+
+**[Raka Alpiansyah](https://github.com/rakaalpiansyah)** · [LinkedIn](https://www.linkedin.com/in/rakaalpiansyah) · [Portfolio](https://rakaalpiansyah.site/)
